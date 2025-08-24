@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Personas Desaparecidas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Buscador de Personas Desaparecidas</h1>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <div class="search-container">
+                <h2>Buscar Persona</h2>
+                <form id="searchForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Nombre completo">
+                    </div>
+                    <div class="form-group">
+                        <label for="departamento">Departamento de Desaparición:</label>
+                        <input type="text" id="departamento" name="departamento" placeholder="Ej. Antioquia">
+                    </div>
+                    <div class="form-group">
+                        <label for="edad">Rango de Edad:</label>
+                        <input type="text" id="edad" name="edad" placeholder="Ej. 20 o 20-30">
+                    </div>
+                    <button type="submit">Buscar</button>
+                </form>
+            </div>
+            <div id="searchResults" class="results-container">
+                </div>
+        </section>
+
+        <section class="stats-section">
+            <h2>Estadísticas</h2>
+            <div class="stats-container" id="statsContainer">
+                </div>
+            
+            <div class="charts-container">
+                <div class="chart-card">
+                    <h3>Personas por Departamento</h3>
+                    <canvas id="chartDepartamentos"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Personas por Edad</h3>
+                    <canvas id="chartEdades"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Personas por Género</h3>
+                    <canvas id="chartGeneros"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Buscador de Desaparecidos - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
